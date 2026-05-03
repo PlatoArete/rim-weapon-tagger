@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Rim Weapon Tagger</name>
+  <author>PlatoArete</author>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <packageId>PlatoArete.RimWeaponTagger</packageId>
+  <description>Automatically classifies melee weapons into broad weapon families and displays the result in weapon info cards.</description>
+</ModMetaData>
